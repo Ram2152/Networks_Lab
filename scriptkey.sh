@@ -1,0 +1,11 @@
+java VirtualNode 172.28.150.190 10.34.149.206 5000 5001 &
+sleep 1
+java VirtualNode 172.28.150.190 10.34.149.206 5000 5002 &
+sleep 1
+java VirtualNode 172.28.150.190 10.34.149.206 5000 5003 &
+sleep 1
+java VirtualNode 172.28.150.190 10.34.149.206 5000 5004 &
+sleep 1
+java VirtualNode 172.28.150.190 10.34.149.206 5000 5005 &
+sleep 1
+java VirtualNode 172.28.150.190 10.34.149.206 5000 5006

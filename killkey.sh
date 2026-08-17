@@ -1,0 +1,6 @@
+pkill -9 -f "java VirtualNode 172.28.150.190 10.34.149.206 5000 5001"
+pkill -9 -f "java VirtualNode 172.28.150.190 10.34.149.206 5000 5002"
+pkill -9 -f "java VirtualNode 172.28.150.190 10.34.149.206 5000 5003"
+pkill -9 -f "java VirtualNode 172.28.150.190 10.34.149.206 5000 5004"
+pkill -9 -f "java VirtualNode 172.28.150.190 10.34.149.206 5000 5005"
+pkill -9 -f "java VirtualNode 172.28.150.190 10.34.149.206 5000 5006"
